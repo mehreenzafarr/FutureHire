@@ -45,6 +45,10 @@ FutureHire/
 
 The goal of FutureHire is to help users build confidence and improve interview skills using AI-powered practice sessions.
 
+## 🌐 Live Demo
+
+https://your-app-name.streamlit.app
+
 ## 👨‍💻 Author
 
 Mehreen Zafar
